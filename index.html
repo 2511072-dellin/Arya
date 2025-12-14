@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arya Yusril - Photography Portfolio</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet"
+    />
+</head>
+<body>
+    <header id="navbar">
+        <div class="logo">ARYA</div>
+        <nav class="desktop-nav">
+            <a href="#hero">Home</a>
+            <a href="#about">About</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <button class="menu-toggle" id="menu-toggle">☰</button>
+        <nav class="mobile-nav" id="mobile-nav">
+            <a href="#hero">Home</a>
+            <a href="#about">About</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h1>Capturing Stories in Every Frame</h1>
+            <p>Photography | Storyteller</p>
+            <a href="#gallery" class="cta-button">View Work</a>
+        </div>
+    </section>
+
+    <section id="about" class="container about">
+        <h2>About Me</h2>
+        <div class="about-grid">
+            <div class="story">
+                <p>
+                    Photography for me is more than a hobby it's how I understand the
+                    world. Since high school, I have been captivated by how a single
+                    moment can be captured and tell a story without words.
+                </p>
+                <p>
+                    I am a first-semester Informatics student at Mulia University,
+                    continuously honing my photography skills while learning technology.
+                </p>
+            </div>
+            <div class="skills">
+                <h3>Skills</h3>
+                <span class="skill-tag">Street Photography</span>
+                <span class="skill-tag">Portrait</span>
+                <span class="skill-tag">Landscape</span>
+                <span class="skill-tag">Snapseed</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="container gallery">
+        <h2>Selected Gallery</h2>
+        <div class="filter-buttons">
+            <button class="filter active" data-category="all">All</button>
+            <button class="filter" data-category="Nature">Nature</button>
+            <button class="filter" data-category="portrait">Portrait</button>
+            <button class="filter" data-category="landscape">Landscape</button>
+        </div>
+
+        <div class="photo-grid" id="photo-grid">
+            <div class="photo-item" data-category="Nature">
+                <img
+                    src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?q=80&w=300&auto=format"
+                    alt="Nature"
+                />
+            </div>
+            <div class="photo-item" data-category="portrait">
+                <img
+                    src="../dellin.jpg"
+                    alt="Portrait"
+                />
+            </div>
+            <div class="photo-item" data-category="landscape">
+                <img
+                    src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?q=80&w=300&auto=format"
+                    alt="Landscape"
+                />
+            </div>
+            <div class="photo-item" data-category="Nature">
+                <img
+                    src="https://images.unsplash.com/photo-1485178575877-1a13bf489dfe?q=80&w=300&auto=format"
+                    alt="Urban"
+                />
+            </div>
+            <div class="photo-item" data-category="portrait">
+                <img
+                    src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=300&auto=format"
+                    alt="Candid"
+                />
+            </div>
+            <div class="photo-item" data-category="landscape">
+                <img
+                    src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?q=80&w=300&auto=format"
+                    alt="Mountain"
+                />
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container contact">
+        <h2>Contact Me</h2>
+        <p>Have a project? Send a message, or contact me via social media.</p>
+        <form id="contact-form">
+            <input type="text" name="name" placeholder="Your Name" required />
+            <input type="email" name="email" placeholder="Your Email" required />
+            <textarea
+                name="message"
+                rows="5"
+                placeholder="Your Message"
+                required
+            ></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2025 Arya Yusril. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
